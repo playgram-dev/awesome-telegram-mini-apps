@@ -14,6 +14,15 @@
 - 🤖 **Telegram Bots Catalog:** https://playgram.pages.dev/en/bots/
 - ℹ️ **About Playgram:** https://playgram.pages.dev/en/about/
 
+
+## Submit Your Bot or Mini App (Free)
+
+Playgram is an open, free self-serve directory for third-party Telegram Bots and Mini Apps:
+
+- **Submit Free via Playgram Studio:** [Open Playgram Studio](https://t.me/PlaygramStoreBot/store?startapp=studio) (no listing fees, instant ownership verification)
+- **Submission Guide & FAQ:** [playgram.pages.dev/en/submit/](https://playgram.pages.dev/en/submit/)
+- **Developer Growth Tools (Quick-Rate & Webhooks):** [playgram.pages.dev/en/developers/](https://playgram.pages.dev/en/developers/)
+
 ---
 
 ## Top Telegram Mini Apps
